@@ -3,232 +3,252 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ye Yint Myint Aung (James) | Robotics, embedded systems and AI</title>
-<meta name="description" content="Ye Yint Myint Aung (James): Computer Engineering student at Singapore Polytechnic building robots, embedded systems and AI. Founder of Zhetalis.">
-<meta name="theme-color" content="#1c1c1c">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<title>Ye Yint Myint Aung (James) | Computer Engineer</title>
+<meta name="description" content="Ye Yint Myint Aung (James): Computer Engineering student at Singapore Polytechnic working on robotics, embedded systems and AI. Founder of Zhetalis.">
+<style>
+  :root { --ink:#0f1720; --muted:#5b6672; --line:#e3e7eb; --bg:#fbfbfa; --card:#fff; --accent:#0b6e5f; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+  nav { position: sticky; top: 0; background: rgba(251,251,250,.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); z-index: 5; }
+  nav .wrap { display:flex; gap:20px; align-items:center; height:52px; overflow-x:auto; white-space:nowrap; scrollbar-width:none; }
+  nav .wrap::-webkit-scrollbar { display:none; }
+  nav b { margin-right:auto; }
+  nav a { color: var(--muted); font-size: 14px; }
+  header { padding: 56px 0 36px; }
+  .hero { display:grid; grid-template-columns: 168px 1fr; gap: 32px; align-items:center; }
+  .hero img { width:168px; height:168px; object-fit:cover; border-radius: 12px; }
+  h1 { font-size: clamp(28px, 4.5vw, 42px); line-height:1.1; margin:0 0 8px; letter-spacing:-.5px; }
+  .tagline { font-size: 18px; color: var(--muted); margin: 0 0 16px; max-width: 640px; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; }
+  .links a { border:1px solid var(--line); background:var(--card); padding:7px 13px; border-radius: 8px; font-size:14px; color:var(--ink); }
+  .stats { display:grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-top: 34px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .stat b { display:block; font-size: 17px; }
+  .stat span { color: var(--muted); font-size: 13.5px; }
+  section { padding: 34px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); margin: 0 0 18px; }
+  .grid { display:grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .card h3 { margin:0 0 2px; font-size: 17px; }
+  .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 8px; }
+  .card p { margin: 0 0 8px; font-size: 15px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top: 8px; }
+  .tags span { font-size:12px; background:#eef3f1; color:#24463f; padding:3px 8px; border-radius: 99px; }
+  .badge { display:inline-block; font-size:12px; font-weight:600; color:#fff; background:var(--accent); padding:2px 8px; border-radius:99px; margin-left:6px; vertical-align: 2px; }
+  .row { display:flex; justify-content:space-between; gap: 14px; flex-wrap: wrap; }
+  .timeline .card { margin-bottom: 12px; }
+  .skills { display:grid; grid-template-columns: 200px 1fr; gap: 10px 20px; font-size: 15px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: #2b343d; }
+  blockquote { margin:0; font-size: 18px; line-height: 1.6; border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
+  blockquote footer { font-size: 14px; color: var(--muted); margin-top: 10px; }
+  ul.clean { margin: 0; padding-left: 18px; }
+  ul.clean li { margin-bottom: 6px; }
+  .certs { display:grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+  .cert { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .cert a.thumb { display:block; height: 210px; overflow:hidden; background:#f1f3f2; }
+  .cert a.thumb img { width:100%; height:100%; object-fit:cover; object-position: top; display:block; }
+  .cert .body { padding: 12px 14px; font-size: 14px; }
+  .cert .body b { display:block; font-size:15px; }
+  .cert .body span { color: var(--muted); font-size: 13px; }
+  .verify { list-style:none; padding:0; margin: 16px 0 0; display:grid; grid-template-columns: repeat(2,1fr); gap: 8px 20px; font-size: 14.5px; }
+  @media (max-width: 760px) { .certs { grid-template-columns: 1fr 1fr; } .verify { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .certs { grid-template-columns: 1fr; } }
+  footer.site { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: 18px; }
+    .hero img { width:120px; height:120px; }
+    .stats, .grid { grid-template-columns: 1fr 1fr; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 10px; }
+  }
+  @media (max-width: 480px) { .stats, .grid { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 
-<main id="top">
+<nav><div class="wrap">
+  <b>James Aung</b>
+  <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+</div></nav>
 
-<header class="hero">
-  <div class="hero__top wrap">
-    <a class="hero__name" href="#top">Ye Yint Myint Aung (James)</a>
-    <nav class="hero__nav" aria-label="Sections">
-      <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
-    </nav>
-  </div>
-
-
-  <div class="hero__foot wrap">
-    <h1 class="display lines">
-      <span class="line"><span data-line style="--i:0">I build robots that</span></span>
-      <span class="line"><span data-line style="--i:1">see, decide and kick.</span></span>
-    </h1>
-    <div class="hero__side" data-load style="--d:420ms">
-      <p>Computer Engineering at Singapore Polytechnic, Data Science at ASU Online, founder of Zhetalis. Working towards a RoboCup team.</p>
-      <a class="button" href="mailto:htaittinye@gmail.com">Email me</a>
-    </div>
-  </div>
-  <div class="strip" tabindex="0" aria-label="Pictures of my work, scroll sideways">
-    <figure class="frame" data-caption="Outpost Red, the habitat"><img src="img/outpost-habitat.jpg" alt="Inside the Mars habitat in Outpost Red" width="1280" height="720" fetchpriority="high"></figure>
-    <figure class="frame" data-caption="ROS 2 striker, scoring in simulation"><img src="img/striker.gif" alt="Top-down view of the simulated striker robot circling the ball and scoring" width="400" height="280" fetchpriority="high"></figure>
-    <figure class="frame" data-caption="Pitching StoreFlow at the Makino finals"><img src="certs/makino-pitch.jpg" alt="James pitching StoreFlow to the judges" width="1300" height="975" fetchpriority="high"></figure>
-    <figure class="frame" data-caption="Zhetela, my local-LLM study app"><img src="img/zhetela.jpg" alt="Zhetela, the study companion character, smiling" width="724" height="724"></figure>
-    <figure class="frame" data-caption="Outpost Red, the landing cutscene"><img src="img/outpost-landing.jpg" alt="A lander touching down next to a supply pod on Mars" width="1280" height="588"></figure>
-    <figure class="frame" data-caption="Makino Future Makers Challenge, 2026"><img src="certs/makino-cert.jpg" alt="Makino Future Makers Challenge certificate" width="1300" height="975" loading="lazy"></figure>
-    <figure class="frame" data-caption="James, Singapore"><img src="photo.jpg" alt="Portrait of James" width="800" height="800" loading="lazy"></figure>
-    <figure class="frame" data-caption="AWS Academy Cloud Foundations"><img src="certs/cert-aws.jpg" alt="AWS Academy Cloud Foundations certificate" width="1000" height="772" loading="lazy"></figure>
-    <figure class="frame" data-caption="Arizona State University, BS Data Science"><img src="docs/asu-admission.png" alt="Arizona State University admission letter" width="1105" height="1430" loading="lazy"></figure>
-    <figure class="frame" data-caption="Docker, Dell Technologies"><img src="certs/cert-docker.jpg" alt="Getting Up to Speed with Docker certificate" width="1040" height="494" loading="lazy"></figure>
-    <figure class="frame" data-caption="Kubernetes, Dell Technologies"><img src="certs/cert-kuber.jpg" alt="Exploring Kubernetes certificate" width="1040" height="494" loading="lazy"></figure>
-  </div>
-  <p class="strip__caption wrap" id="strip-caption">Pitching StoreFlow at the Makino finals</p>
-</header>
-
-<section id="work" class="work wrap">
-  <div class="work__top">
-    <h2 class="head" data-reveal>Work</h2>
-    <p class="remark" data-reveal style="--i:1">Everything here had to run for real: on a robot, in front of judges, or offline on a laptop.</p>
-  </div>
-
-  <article class="project project--live" id="striker">
-    <div class="pitch" data-reveal>
-      <canvas id="pitch" width="1020" height="720" aria-label="A small football pitch. Click or tap to drop the ball; the robot finds it, gets behind it and shoots."></canvas>
-      <img class="pitch__fallback" src="img/striker.gif" alt="The striker robot circling the ball and scoring in simulation" width="400" height="280" loading="lazy">
-    </div>
-    <div class="project__text">
-      <h3 class="lead" data-reveal style="--i:1">ROS 2 striker</h3>
-      <p class="meta" data-reveal style="--i:1">Personal project, 2026</p>
-      <p data-reveal style="--i:2">A RoboCup-style striker. A camera finds the ball and turns the pixel into metres, and a C++ behaviour tree walks the robot behind the ball, lines up with the goal and kicks. In testing it scored 12 goals from 12 kicks.</p>
-      <p data-reveal style="--i:2">This pitch runs the same plan. Click anywhere on it to drop the ball.</p>
-      <p class="readout" data-reveal style="--i:3"><span id="pitch-state">Searching for the ball</span> · <span id="pitch-goals">0 goals</span></p>
-      <div class="actions" data-reveal style="--i:3">
-        <button class="button button--ghost" type="button" id="pitch-drop">Drop a new ball</button>
-        <a class="link" href="https://github.com/till-whiteash/ros2-striker">Code on GitHub</a>
+<header><div class="wrap">
+  <div class="hero">
+    <img src="photo.jpg" alt="Portrait of Ye Yint Myint Aung (James)">
+    <div>
+      <h1>Ye Yint Myint Aung (James)</h1>
+      <p class="tagline">Final-year Computer Engineering student at Singapore Polytechnic. I build robots, embedded systems and AI that work outside the demo. Founder of Zhetalis.</p>
+      <div class="links">
+        <a href="mailto:htaittinye@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/yeyintmyintaung-james/">LinkedIn</a>
+        <a href="https://github.com/till-whiteash">GitHub</a>
+        <a href="https://zhetalis.com">Zhetalis</a>
       </div>
     </div>
-  </article>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>1st Place</b><span>Makino Asia Future Makers 2026</span></div>
+    <div class="stat"><b>Founder</b><span>Zhetalis, Singapore &amp; Kaohsiung</span></div>
+    <div class="stat"><b>9 workshops</b><span>Taught as SP RITE student instructor</span></div>
+    <div class="stat"><b>IELTS 8.0</b><span>Academic, C1 (2026)</span></div>
+  </div>
+</div></header>
 
-  <article class="project project--left">
-    <figure class="shot shot--32" data-shutter><img src="certs/makino-pitch.jpg" alt="James pitching StoreFlow, slides about the YOLO model on two screens" width="1300" height="975"></figure>
-    <div class="project__text">
-      <h3 class="lead">StoreFlow, 1st Place</h3>
-      <p class="meta">Makino Asia Future Makers Challenge, 2026</p>
+<main class="wrap">
+
+<section id="experience" class="timeline">
+  <h2>Experience &amp; Leadership</h2>
+  <div class="card">
+    <div class="row"><h3>Drone Engineer (Flight Systems), AirClip</h3><span class="meta">Nov 2026 - Present</span></div>
+    <div class="meta">Startup, Singapore Polytechnic spinoff</div>
+    <p>In charge of the flying mechanism for AirClip's first drone prototype, which is designed to carry a 100 g payload: ESP32 and SpeedyBee F405 flight controller with IMU, motor circuitry and torque testing towards stable flight. Part of a 4-engineer team from SP and NTU.</p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Founder, Zhetalis</h3><span class="meta">Oct 2026 - Present</span></div>
+    <p>Founded a Singapore-registered engineering company with a 7-person team across Singapore and Kaohsiung, Taiwan, building web and mobile apps, AI features and IoT systems. <a href="https://zhetalis.com">zhetalis.com</a></p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Co-Founder, LocalEdge SG</h3><span class="meta">Jun 2026 - Nov 2026</span></div>
+    <p>Co-founded a student team building practical tech for students and local businesses. Led the team to 1st place at the Makino Asia Future Makers Challenge and won the FirstWave Sparks Award.</p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Events IC (EXCO), SP RITE</h3><span class="meta">AY2026/27</span></div>
+    <p>Student instructor for 9 workshops with over 100 participants in total (C++, Python, APIs, Arduino, ESP32, Electronics 101, 3D printing, laser cutting), and wrote their proposals and risk assessments. Hosted club hackathons, and Student IC for Electronics 101 and the 2026 AGM.</p>
+  </div>
+  <div class="card">
+    <div class="row"><h3>Event Coordinator (Volunteer), World Robot Olympiad at Singapore Polytechnic</h3><span class="meta">2025</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>StoreFlow <span class="badge">1st Place</span></h3>
+      <div class="meta">Makino Asia Future Makers Challenge, 2026</div>
       <p>A lights-out smart tool room. Staff tap an RFID card and a locker opens; YOLO and a custom CNN on a Raspberry Pi, plus a load cell in each locker, check every item against the dispense log to flag theft, jams and miscounts. SGD 318 per prototype unit. I pitched it solo at the finals.</p>
+      <div class="tags"><span>YOLO</span><span>CNN</span><span>Raspberry Pi</span><span>RFID</span><span>Load cells</span></div>
     </div>
-  </article>
-
-  <article class="project project--right">
-    <div class="project__text">
-      <h3 class="lead">Zhetela</h3>
-      <p class="meta">Personal project, 2026</p>
-      <p>A desktop study app built on an abliterated local LLM: I abliterated Qwen 3.8 (27B parameters) with the OBLITERATUS toolkit and run it on my own machine. It grades written reasoning, and every quote it cites is checked against the course slides.</p>
+    <div class="card">
+      <h3>Shifa</h3>
+      <div class="meta">AWS Agentic AI Hackathon, AWS Summit Dubai, 2026</div>
+      <p>A voice and chat AI that triages symptoms, picks the right specialist and phones the clinic to book, in Arabic or English. Guardrails blocked 17 of 18 unsafe prompts, and it never diagnoses or prescribes.</p>
+      <div class="tags"><span>AWS Lambda</span><span>Bedrock AgentCore</span><span>Claude</span><span>Twilio</span><span>DynamoDB</span></div>
     </div>
-    <figure class="shot shot--45" data-shutter><img src="img/zhetela.jpg" alt="Zhetela, a silver-haired study companion character" width="724" height="724"></figure>
-  </article>
-
-  <article class="project project--inset">
-    <figure class="shot shot--169" data-shutter><img src="img/outpost-landing.jpg" alt="A lander firing its engines above the Martian ground next to a supply pod" width="1280" height="588"></figure>
-    <div class="project__text">
-      <h3 class="lead">Outpost Red</h3>
-      <p class="meta">NASA Space Apps Challenge, with Zhetalis, 2026</p>
-      <p>A browser game for children aged 7 to 12 who run a Mars base, built on real NASA data: MOLA terrain, the Spirit rover route, NOAA solar flares and live JPL rover photos and weather. <a class="link" href="https://github.com/till-whiteash/NASA">Code on GitHub</a></p>
+    <div class="card">
+      <h3>Outpost Red</h3>
+      <div class="meta">NASA Space Apps Challenge, Zhetalis, 2026</div>
+      <p>A browser game for children aged 7-12 who run a Mars base, built on real NASA data: MOLA terrain, the Spirit rover route, NOAA solar flares and live JPL rover photos and weather.</p>
+      <div class="tags"><span>Three.js</span><span>WebGL</span><span>JavaScript</span><span>NASA APIs</span></div>
     </div>
-  </article>
-
-  <div class="more">
-    <h3 class="lead" data-reveal>More projects</h3>
-    <dl class="more__list">
-      <div data-reveal style="--i:1"><dt>Shifa</dt><dd>AWS Agentic AI Hackathon, AWS Summit Dubai, 2026. A voice and chat AI that triages symptoms, picks the right specialist and phones the clinic to book, in Arabic or English. Guardrails blocked 17 of 18 unsafe prompts. <a class="link" href="https://github.com/manav2701/Team9Aws">Code</a></dd></div>
-      <div data-reveal style="--i:1"><dt>Vending machine</dt><dd>Embedded Systems, 2026. An STM32F103RB vending machine in embedded C with a custom PCB, Raspberry Pi 4B, stepper motor, LCD, buzzer and keypad, plus a payment system.</dd></div>
-      <div data-reveal style="--i:2"><dt>Image classification</dt><dd>Machine Learning and AI, 2026. A CNN classifier trained in TensorFlow and Keras with transfer learning, deployed in Streamlit with live camera inference.</dd></div>
-      <div data-reveal style="--i:2"><dt>Other competitions</dt><dd>TwinCAT Hackathon by Beckhoff (PLC programming), First Spark Challenge (FirstWave Sparks Award: US$900 in ChatGPT credits for the team), CBAC Criminal Behavioural Analysis (MHA).</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="experience" class="exp wrap">
-  <figure class="exp__photo" data-shutter><img src="photo.jpg" alt="Portrait of James" width="800" height="800"></figure>
-  <div class="exp__body">
-    <h2 class="head" data-reveal>Experience</h2>
-    <ol class="exp__list">
-      <li class="exp__row"><div class="exp__name"><h3>Drone Engineer (Flight Systems), AirClip</h3><span class="meta">Nov 2026 to now</span></div>
-        <div class="exp__more"><div><p>A startup spun off from Singapore Polytechnic. In charge of the flying mechanism for the first drone prototype, built to carry a 100 g payload: ESP32 and SpeedyBee F405 flight controller with IMU, motor circuitry and torque testing towards stable flight. One of four engineers from SP and NTU.</p></div></div></li>
-      <li class="exp__row"><div class="exp__name"><h3>Founder, Zhetalis</h3><span class="meta">Oct 2026 to now</span></div>
-        <div class="exp__more"><div><p>A Singapore-registered engineering company with a 7-person team across Singapore and Kaohsiung, Taiwan, building web and mobile apps, AI features and IoT systems. <a class="link" href="https://zhetalis.com">zhetalis.com</a></p></div></div></li>
-      <li class="exp__row"><div class="exp__name"><h3>Co-Founder, LocalEdge SG</h3><span class="meta">Jun to Nov 2026</span></div>
-        <div class="exp__more"><div><p>A student team building practical tech for students and local businesses. Led the team to 1st place at the Makino Asia Future Makers Challenge and won the FirstWave Sparks Award.</p></div></div></li>
-      <li class="exp__row"><div class="exp__name"><h3>Events IC (EXCO), SP RITE</h3><span class="meta">AY2026/27</span></div>
-        <div class="exp__more"><div><p>Student instructor for 9 workshops with over 100 participants in total: C++, Python, APIs, Arduino, ESP32, Electronics 101, 3D printing and laser cutting. Wrote their proposals and risk assessments, hosted club hackathons, and was Student IC for Electronics 101 and the 2026 AGM.</p></div></div></li>
-      <li class="exp__row"><div class="exp__name"><h3>Event Coordinator, World Robot Olympiad at SP</h3><span class="meta">2025</span></div>
-        <div class="exp__more"><div><p>Volunteer event coordinator for the World Robot Olympiad held at Singapore Polytechnic.</p></div></div></li>
-    </ol>
-  </div>
-</section>
-
-<section id="skills" class="skills">
-  <div class="wrap skills__grid">
-    <h2 class="head" data-reveal>Skills</h2>
-    <dl class="skills__list">
-      <div data-reveal><dt>Robotics</dt><dd>ROS 2 (nodes, topics, launch files, YAML parameters), BehaviorTree.CPP, camera models and ball detection, UDP team communication, drone flight controllers and IMUs</dd></div>
-      <div data-reveal style="--i:1"><dt>Industrial automation</dt><dd>PLC programming with Beckhoff TwinCAT 3 (IEC 61131-3)</dd></div>
-      <div data-reveal><dt>Embedded and IoT</dt><dd>STM32, Raspberry Pi, Arduino, ESP32, RFID, load cells, sensors and actuators, custom PCBs, embedded C and C++</dd></div>
-      <div data-reveal style="--i:1"><dt>AI and vision</dt><dd>YOLO, CNNs, transfer learning, TensorFlow and Keras, agentic AI, LLMs, LLM abliteration (OBLITERATUS, Qwen 3.8 27B)</dd></div>
-      <div data-reveal><dt>Programming</dt><dd>Python, C, C++, C#, Java, JavaScript, HTML and CSS, Dart, Assembly, SQL</dd></div>
-      <div data-reveal style="--i:1"><dt>Cloud and software</dt><dd>AWS, Google Cloud, Docker, Kubernetes, CI/CD, Git, Flutter, React, Node, Flask, MongoDB</dd></div>
-      <div data-reveal><dt>Making</dt><dd>Fusion 360, AutoCAD, Blender, 3D printing, laser cutting</dd></div>
-      <div data-reveal style="--i:1"><dt>Languages</dt><dd>English and Burmese (native or bilingual), Japanese (limited working). IELTS Academic 8.0</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="education" class="edu wrap">
-  <h2 class="head" data-reveal>Education</h2>
-  <div class="edu__grid">
-    <div data-reveal>
-      <h3 class="lead">Singapore Polytechnic</h3>
-      <p class="meta">Diploma in Computer Engineering, Apr 2024 to May 2027</p>
-      <p>Machine Learning and AI, 5G and AIoT, DevOps for AIoT, Microcontroller Applications, Embedded Computer Systems, OOP and Data Structures, Space Technology.</p>
+    <div class="card">
+      <h3>Vending Machine</h3>
+      <div class="meta">Embedded Systems, Singapore Polytechnic, 2026</div>
+      <p>An STM32F103RB vending machine in embedded C with a custom PCB, Raspberry Pi 4B, stepper motor, LCD, buzzer and keypad, plus a payment system and nutrition-facts website.</p>
+      <div class="tags"><span>STM32</span><span>Embedded C</span><span>Custom PCB</span><span>Raspberry Pi</span></div>
     </div>
-    <div data-reveal style="--i:1">
-      <h3 class="lead">Arizona State University</h3>
-      <p class="meta">BS in Data Science (ASU Online), Spring 2025 to now</p>
-      <p>College of Liberal Arts and Sciences, studied online alongside my diploma. <a class="link" href="docs/asu-admission.png">Admission letter</a> (personal details hidden).</p>
+    <div class="card">
+      <h3>Zhetela: Abliterated Local-LLM Study App</h3>
+      <div class="meta">Personal project, 2026</div>
+      <p>A Python desktop study app built on an abliterated local LLM: I abliterated Qwen 3.8 (27B parameters) with the OBLITERATUS toolkit (refusal-direction ablation) and run it locally. It grades written reasoning, and every quote it cites is checked against the course slides.</p>
+      <div class="tags"><span>Python</span><span>Qwen 3.8 27B</span><span>OBLITERATUS</span><span>LLM abliteration</span><span>MuPDF</span></div>
     </div>
-    <div data-reveal style="--i:2">
-      <h3 class="lead">Outside engineering</h3>
-      <p class="meta">Since 2024</p>
-      <p>Kickboxing and Muay Thai. Medalist at the WAKO Kickboxing Sparring Invitationals 2024.</p>
+    <div class="card">
+      <h3>Image Classification</h3>
+      <div class="meta">Machine Learning &amp; AI, 2026</div>
+      <p>A CNN image classifier trained in TensorFlow/Keras with transfer learning and deployed in Streamlit with live camera inference.</p>
+      <div class="tags"><span>TensorFlow</span><span>Keras</span><span>Streamlit</span></div>
+    </div>
+    <div class="card">
+      <h3>Other competitions</h3>
+      <div class="meta">2026</div>
+      <p>TwinCAT Hackathon by Beckhoff (PLC programming and industrial automation), First Spark Challenge (FirstWave Sparks Award: US$900 in ChatGPT credits for the team), CBAC Criminal Behavioural Analysis (MHA).</p>
     </div>
   </div>
 </section>
 
-<section id="certificates" class="certs">
-  <div class="wrap">
-    <h2 class="head" data-reveal>Certificates</h2>
-    <p class="names" data-reveal><span>1st Place, Makino Asia Future Makers 2026</span>, <span>FirstWave Sparks Award</span>, <span>AWS Academy Cloud Foundations</span>, <span>Google AI Essentials</span>, <span>IELTS Academic 8.0</span>, <span>Docker and Kubernetes with Dell Technologies</span>, <span>Google Cloud skill badges</span>.</p>
-  </div>
-  <div class="row">
-    <a class="row__item" href="certs/makino-cert.jpg"><img src="certs/makino-cert.jpg" alt="Makino Future Makers Challenge certificate" width="1300" height="975" loading="lazy"><span>Makino Future Makers Challenge, 2026</span></a>
-    <a class="row__item" href="certs/cert-aws.jpg"><img src="certs/cert-aws.jpg" alt="AWS Academy Graduate, Cloud Foundations" width="1000" height="772" loading="lazy"><span>AWS Academy Cloud Foundations, 2025</span></a>
-    <a class="row__item" href="docs/asu-admission.png"><img src="docs/asu-admission.png" alt="Arizona State University admission letter" width="1105" height="1430" loading="lazy"><span>ASU admission, Spring 2025</span></a>
-    <a class="row__item" href="certs/cert-docker.jpg"><img src="certs/cert-docker.jpg" alt="Getting Up to Speed with Docker" width="1040" height="494" loading="lazy"><span>Docker, Dell Technologies, 2025</span></a>
-    <a class="row__item" href="certs/cert-kuber.jpg"><img src="certs/cert-kuber.jpg" alt="Exploring Kubernetes" width="1040" height="494" loading="lazy"><span>Kubernetes, Dell Technologies, 2025</span></a>
-  </div>
-  <div class="wrap">
-    <ul class="verify">
-      <li><a class="link" href="https://www.credly.com/badges/ac33a118-7f8e-4009-8d88-77770649ada5">AWS Academy Graduate, Cloud Foundations</a> <span class="meta">Credly</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/specialization/IEC0QECWF6AK">Google AI Essentials Specialization</a> <span class="meta">Nov 2026</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/PQR3EW1BHXCE">Introduction to AI</a> <span class="meta">Nov 2026</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/7MWAG6VVPENA">Maximize Productivity With AI Tools</a> <span class="meta">Nov 2026</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/YO5BD2PYJXRY">Discover the Art of Prompting</a> <span class="meta">Nov 2026</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/EDY30SD52L5X">Use AI Responsibly</a> <span class="meta">Nov 2026</span></li>
-      <li><a class="link" href="https://www.coursera.org/verify/UWE4PHNQ3N4R">Stay Ahead of the AI Curve</a> <span class="meta">Nov 2026</span></li>
-      <li>IELTS Academic Band 8.0 (C1) <span class="meta">British Council, Jan 2026</span></li>
-      <li>Product Management: Building a Product Roadmap <span class="meta">LinkedIn Learning</span></li>
-      <li>Google Cloud AI/ML, Generative AI and MLOps skill badges <span class="meta">Google Cloud</span></li>
-    </ul>
-    <h2 class="head head--small" data-reveal>Recommendations</h2>
-    <p class="lead" data-reveal>Dr Jai, Piyush, Hongbing, Chunho, Rainier, Ewan</p>
-  </div>
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Robotics</dt><dd>ROS 2 (nodes, topics, publishers/subscribers, launch and YAML parameters), behaviour trees, multi-robot communication over UDP broadcast, robot path geometry, drone flight controllers and IMUs</dd>
+    <dt>Industrial automation</dt><dd>PLC programming with Beckhoff TwinCAT 3 (IEC 61131-3)</dd>
+    <dt>Embedded &amp; IoT</dt><dd>STM32, Raspberry Pi, Arduino, ESP32, RFID, load cells, sensors and actuators, custom PCBs, embedded C/C++</dd>
+    <dt>AI &amp; vision</dt><dd>YOLO, CNNs, transfer learning, TensorFlow/Keras, agentic AI, LLMs, LLM abliteration (OBLITERATUS, Qwen 3.8 27B)</dd>
+    <dt>Programming</dt><dd>Python, C, C++, C#, Java, JavaScript, HTML/CSS, Dart, Assembly, SQL</dd>
+    <dt>Cloud &amp; software</dt><dd>AWS, Google Cloud, Docker, Kubernetes, CI/CD, Git, Flutter, React, Node, Flask, MongoDB</dd>
+    <dt>Making</dt><dd>Fusion 360, AutoCAD, Blender, 3D printing, laser cutting</dd>
+  </dl>
 </section>
 
-<section id="contact" class="contact">
-  <img class="contact__photo" src="certs/makino-pitch.jpg" alt="" width="1300" height="975" loading="lazy">
-  <div class="contact__card" data-reveal>
-    <h2 class="lead">Get in touch</h2>
-    <p>Open to internships, robotics teams and engineering work.</p>
-    <dl>
-      <div><dt>Email</dt><dd><a class="link" href="mailto:htaittinye@gmail.com">htaittinye@gmail.com</a></dd></div>
-      <div><dt>Work</dt><dd><a class="link" href="mailto:htait.tin.ye@zhetalis.com">htait.tin.ye@zhetalis.com</a></dd></div>
-      <div><dt>LinkedIn</dt><dd><a class="link" href="https://www.linkedin.com/in/yeyintmyintaung-james/">yeyintmyintaung-james</a></dd></div>
-      <div><dt>GitHub</dt><dd><a class="link" href="https://github.com/till-whiteash">till-whiteash</a></dd></div>
-    </dl>
-    <a class="button button--dark" href="mailto:htaittinye@gmail.com">Email me</a>
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Singapore Polytechnic</h3>
+      <div class="meta">Diploma in Computer Engineering, Apr 2024 - May 2027</div>
+      <p>Machine Learning &amp; AI, 5G &amp; AIoT, DevOps for AIoT, Microcontroller Applications, Embedded Computer Systems, OOP &amp; Data Structures, Space Technology.</p>
+    </div>
+    <div class="card">
+      <h3>Arizona State University (ASU Online)</h3>
+      <div class="meta">BS in Data Science, Spring 2025 - Present</div>
+      <p>College of Liberal Arts and Sciences, studied online alongside my diploma.</p>
+      <p><a href="docs/asu-admission.png" target="_blank" rel="noopener">View admission letter</a> (personal details hidden)</p>
+    </div>
   </div>
+  <ul class="clean" style="margin-top:16px">
+    <li>Languages: English and Burmese (native or bilingual), Japanese (limited working)</li>
+    <li>Outside engineering: kickboxing and Muay Thai (medalist, WAKO Kickboxing Sparring Invitationals 2024)</li>
+  </ul>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="certs">
+    <div class="cert"><a class="thumb" href="certs/makino-cert.jpg" target="_blank" rel="noopener"><img src="certs/makino-cert.jpg" alt="Makino Future Makers Challenge" loading="lazy"></a>
+      <div class="body"><b>Makino Future Makers Challenge</b><span>Certificate of achievement, 2026</span></div></div>
+    <div class="cert"><a class="thumb" href="docs/asu-admission.png" target="_blank" rel="noopener"><img src="docs/asu-admission.png" alt="Arizona State University" loading="lazy"></a>
+      <div class="body"><b>Arizona State University</b><span>Admission, BS in Data Science, Spring 2025 (personal details hidden)</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-aws.jpg" target="_blank" rel="noopener"><img src="certs/cert-aws.jpg" alt="AWS Academy Graduate - Cloud Foundations" loading="lazy"></a>
+      <div class="body"><b>AWS Academy Graduate - Cloud Foundations</b><span>Amazon Web Services, 2025</span> · <a href="https://www.credly.com/badges/ac33a118-7f8e-4009-8d88-77770649ada5" target="_blank" rel="noopener">Verify</a></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-docker.jpg" target="_blank" rel="noopener"><img src="certs/cert-docker.jpg" alt="Getting Up to Speed with Docker" loading="lazy"></a>
+      <div class="body"><b>Getting Up to Speed with Docker</b><span>Dell Technologies, 2025</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-kuber.jpg" target="_blank" rel="noopener"><img src="certs/cert-kuber.jpg" alt="Exploring Kubernetes" loading="lazy"></a>
+      <div class="body"><b>Exploring Kubernetes</b><span>Dell Technologies, 2025</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/makino-pitch.jpg" target="_blank" rel="noopener"><img src="certs/makino-pitch.jpg" alt="Pitching StoreFlow" loading="lazy"></a>
+      <div class="body"><b>Pitching StoreFlow</b><span>Makino Future Makers Challenge finals, 2026</span></div></div>
+  </div>
+  <ul class="verify">
+    <li><a href="https://www.coursera.org/verify/specialization/IEC0QECWF6AK" target="_blank" rel="noopener">Google AI Essentials Specialization</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/PQR3EW1BHXCE" target="_blank" rel="noopener">Introduction to AI</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/7MWAG6VVPENA" target="_blank" rel="noopener">Maximize Productivity With AI Tools</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/YO5BD2PYJXRY" target="_blank" rel="noopener">Discover the Art of Prompting</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/EDY30SD52L5X" target="_blank" rel="noopener">Use AI Responsibly</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/UWE4PHNQ3N4R" target="_blank" rel="noopener">Stay Ahead of the AI Curve</a> <span class="meta">Google, Nov 2026</span></li>
+    <li>IELTS Academic Band 8.0 (C1) <span class="meta">British Council, Jan 2026</span></li>
+    <li>Product Management: Building a Product Roadmap <span class="meta">LinkedIn Learning, Nov 2026</span></li>
+    <li>Rock Your LinkedIn Profile <span class="meta">LinkedIn Learning, Nov 2026</span></li>
+    <li>Google Cloud AI/ML, Generative AI and MLOps skill badges <span class="meta">Google Cloud, 2026</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Recommendations</h2>
+  <p style="margin:0">Dr Jai, Piyush, Hongbing, Chunho, Rainier, Ewan</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to internships, robotics teams and engineering collaboration.<br>
+  Email <a href="mailto:htaittinye@gmail.com">htaittinye@gmail.com</a> or <a href="mailto:htait.tin.ye@zhetalis.com">htait.tin.ye@zhetalis.com</a>, or message me on <a href="https://www.linkedin.com/in/yeyintmyintaung-james/">LinkedIn</a>.</p>
 </section>
 
 </main>
 
-<footer class="foot">
-  <div class="foot__cols wrap">
-    <div><p class="foot__first">Based in</p><p>Singapore</p></div>
-    <div><p class="foot__first">On this page</p><p><a href="#work">Work</a><br><a href="#experience">Experience</a><br><a href="#skills">Skills</a><br><a href="#certificates">Certificates</a></p></div>
-    <div><p class="foot__first">Elsewhere</p><p><a href="https://github.com/till-whiteash">GitHub</a><br><a href="https://www.linkedin.com/in/yeyintmyintaung-james/">LinkedIn</a><br><a href="https://zhetalis.com">Zhetalis</a></p></div>
-    <div><p class="foot__first">Now</p><p>Building towards a RoboCup humanoid team</p></div>
-  </div>
-  <div class="foot__mark wrap">
-    <svg viewBox="0 0 1000 150" role="img" aria-label="James Aung"><text x="0" y="128" textLength="1000" lengthAdjust="spacingAndGlyphs">James Aung</text></svg>
-    <p class="foot__legal">© 2026 Ye Yint Myint Aung</p>
-  </div>
-</footer>
+<footer class="site"><div class="wrap">Ye Yint Myint Aung (James), Singapore, 2026</div></footer>
 
-<script src="site.js"></script>
 </body>
 </html>
