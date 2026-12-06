@@ -14,7 +14,8 @@
   a:hover { text-decoration: underline; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
   nav { position: sticky; top: 0; background: rgba(251,251,250,.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); z-index: 5; }
-  nav .wrap { display:flex; gap:20px; align-items:center; height:52px; overflow-x:auto; white-space:nowrap; }
+  nav .wrap { display:flex; gap:20px; align-items:center; height:52px; overflow-x:auto; white-space:nowrap; scrollbar-width:none; }
+  nav .wrap::-webkit-scrollbar { display:none; }
   nav b { margin-right:auto; }
   nav a { color: var(--muted); font-size: 14px; }
   header { padding: 56px 0 36px; }
