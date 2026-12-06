@@ -48,6 +48,16 @@
   blockquote footer { font-size: 14px; color: var(--muted); margin-top: 10px; }
   ul.clean { margin: 0; padding-left: 18px; }
   ul.clean li { margin-bottom: 6px; }
+  .certs { display:grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+  .cert { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .cert a.thumb { display:block; height: 210px; overflow:hidden; background:#f1f3f2; }
+  .cert a.thumb img { width:100%; height:100%; object-fit:cover; object-position: top; display:block; }
+  .cert .body { padding: 12px 14px; font-size: 14px; }
+  .cert .body b { display:block; font-size:15px; }
+  .cert .body span { color: var(--muted); font-size: 13px; }
+  .verify { list-style:none; padding:0; margin: 16px 0 0; display:grid; grid-template-columns: repeat(2,1fr); gap: 8px 20px; font-size: 14.5px; }
+  @media (max-width: 760px) { .certs { grid-template-columns: 1fr 1fr; } .verify { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .certs { grid-template-columns: 1fr; } }
   footer.site { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
   @media (max-width: 760px) {
     .hero { grid-template-columns: 1fr; gap: 18px; }
@@ -63,7 +73,7 @@
 
 <nav><div class="wrap">
   <b>James Aung</b>
-  <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
 </div></nav>
 
 <header><div class="wrap">
@@ -175,7 +185,7 @@
 </section>
 
 <section id="education">
-  <h2>Education &amp; Certifications</h2>
+  <h2>Education</h2>
   <div class="grid">
     <div class="card">
       <h3>Singapore Polytechnic</h3>
@@ -190,12 +200,38 @@
     </div>
   </div>
   <ul class="clean" style="margin-top:16px">
-    <li>IELTS Academic Band 8.0 (C1), British Council, 2026</li>
-    <li>AWS Academy Graduate - Cloud Foundations, 2025</li>
-    <li>Getting Up to Speed with Docker and Exploring Kubernetes, Dell Technologies, 2025</li>
-    <li>Google AI Essentials Specialization, 2026; Google Cloud AI/ML, Generative AI and MLOps badges, 2026</li>
     <li>Languages: English and Burmese (native or bilingual), Japanese (limited working)</li>
     <li>Outside engineering: kickboxing and Muay Thai (medalist, WAKO Kickboxing Sparring Invitationals 2024)</li>
+  </ul>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="certs">
+    <div class="cert"><a class="thumb" href="certs/makino-cert.jpg" target="_blank" rel="noopener"><img src="certs/makino-cert.jpg" alt="Makino Future Makers Challenge" loading="lazy"></a>
+      <div class="body"><b>Makino Future Makers Challenge</b><span>Certificate of achievement, 2026</span></div></div>
+    <div class="cert"><a class="thumb" href="docs/asu-admission.png" target="_blank" rel="noopener"><img src="docs/asu-admission.png" alt="Arizona State University" loading="lazy"></a>
+      <div class="body"><b>Arizona State University</b><span>Admission, BS in Data Science, Spring 2025 (personal details hidden)</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-aws.jpg" target="_blank" rel="noopener"><img src="certs/cert-aws.jpg" alt="AWS Academy Graduate - Cloud Foundations" loading="lazy"></a>
+      <div class="body"><b>AWS Academy Graduate - Cloud Foundations</b><span>Amazon Web Services, 2025</span> · <a href="https://www.credly.com/badges/ac33a118-7f8e-4009-8d88-77770649ada5" target="_blank" rel="noopener">Verify</a></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-docker.jpg" target="_blank" rel="noopener"><img src="certs/cert-docker.jpg" alt="Getting Up to Speed with Docker" loading="lazy"></a>
+      <div class="body"><b>Getting Up to Speed with Docker</b><span>Dell Technologies, 2025</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/cert-kuber.jpg" target="_blank" rel="noopener"><img src="certs/cert-kuber.jpg" alt="Exploring Kubernetes" loading="lazy"></a>
+      <div class="body"><b>Exploring Kubernetes</b><span>Dell Technologies, 2025</span></div></div>
+    <div class="cert"><a class="thumb" href="certs/makino-pitch.jpg" target="_blank" rel="noopener"><img src="certs/makino-pitch.jpg" alt="Pitching StoreFlow" loading="lazy"></a>
+      <div class="body"><b>Pitching StoreFlow</b><span>Makino Future Makers Challenge finals, 2026</span></div></div>
+  </div>
+  <ul class="verify">
+    <li><a href="https://www.coursera.org/verify/specialization/IEC0QECWF6AK" target="_blank" rel="noopener">Google AI Essentials Specialization</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/PQR3EW1BHXCE" target="_blank" rel="noopener">Introduction to AI</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/7MWAG6VVPENA" target="_blank" rel="noopener">Maximize Productivity With AI Tools</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/YO5BD2PYJXRY" target="_blank" rel="noopener">Discover the Art of Prompting</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/EDY30SD52L5X" target="_blank" rel="noopener">Use AI Responsibly</a> <span class="meta">Google, Nov 2026</span></li>
+    <li><a href="https://www.coursera.org/verify/UWE4PHNQ3N4R" target="_blank" rel="noopener">Stay Ahead of the AI Curve</a> <span class="meta">Google, Nov 2026</span></li>
+    <li>IELTS Academic Band 8.0 (C1) <span class="meta">British Council, Jan 2026</span></li>
+    <li>Product Management: Building a Product Roadmap <span class="meta">LinkedIn Learning, Nov 2026</span></li>
+    <li>Rock Your LinkedIn Profile <span class="meta">LinkedIn Learning, Nov 2026</span></li>
+    <li>Google Cloud AI/ML, Generative AI and MLOps skill badges <span class="meta">Google Cloud, 2026</span></li>
   </ul>
 </section>
 
